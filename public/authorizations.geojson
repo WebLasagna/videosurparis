@@ -1,0 +1,581 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.3715589,
+          48.8201615
+        ]
+      },
+      "properties": {
+        "id": "20250744 VS 75",
+        "type": "VS",
+        "name": "David MAIGNAN",
+        "role": "Chef de la section des tunnels, des berges et du périphérique",
+        "company": "SECURISATION DU PERIPHERIQUE PARISIEN ET AXES ROUTIERS PARIS INTRA-MUROS",
+        "address": "13 avenue de la Porte d'Ivry",
+        "postal_code": "75013",
+        "arrondissement": "13",
+        "date": "05/06/2025",
+        "perimeter": "Périphérique et Paris intra-muros",
+        "source_file": "arrete_cadre_publication_cdvp_26_mai_2025_2_ocr.txt",
+        "page": 4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.3715589,
+          48.8201615
+        ]
+      },
+      "properties": {
+        "id": "20250799 VS 75",
+        "type": "VS",
+        "name": "David MAIGNAN",
+        "role": "Chef de la section des tunnels, des berges et du périphérique",
+        "company": "SECURISATION DES 12 TUNNELS PARISIENS DE + DE 300 METRES",
+        "address": "13 avenue de la Porte d'Ivry",
+        "postal_code": "75013",
+        "arrondissement": "13",
+        "date": "05/06/2025",
+        "perimeter": "Tunnels parisiens",
+        "source_file": "arrete_cadre_publication_cdvp_26_mai_2025_2_ocr.txt",
+        "page": 4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.3734664,
+          48.8431701
+        ]
+      },
+      "properties": {
+        "id": "20252103 VS 75",
+        "type": "VS",
+        "name": "Côme BERGAIN",
+        "role": "directeur RATP du matériel roulant ferroviaire",
+        "company": "RATP MATERIEL ROULANT DANS LES RAMES DU RER A ET B",
+        "address": "54 quai de la Rapée",
+        "postal_code": "75012",
+        "arrondissement": "12",
+        "date": "05/06/2025",
+        "perimeter": "RER A : Rames circulant entre les stations Saint-Germain-en-Laye Marne-la-Vallée-Chessy Boissy-Saint-Léger | RER B : Rames situées entre les stations Gare du Nord Robinson Saint-Rémy-lès-Chevreuse",
+        "source_file": "arrete_cadre_publication_cdvp_26_mai_2025_2_ocr.txt",
+        "page": 5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.3362536,
+          48.863741
+        ]
+      },
+      "properties": {
+        "id": "20250960 VS 75",
+        "type": "VS",
+        "name": "Jean MAÏA",
+        "role": "secrétaire général",
+        "company": "CONSEIL CONSTITUTIONNEL",
+        "address": "2 rue de Montpensier",
+        "postal_code": "75001",
+        "arrondissement": "01",
+        "date": "05/06/2025",
+        "perimeter": "2-8 rue de Montpensier",
+        "source_file": "arrete_cadre_publication_cdvp_26_mai_2025_2_ocr.txt",
+        "page": 5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.3428579,
+          48.8602897
+        ]
+      },
+      "properties": {
+        "id": "20250803 VS 75",
+        "type": "VS",
+        "name": "Cédric ALAPHILIPPE",
+        "role": "directeur sécurité/sûreté",
+        "company": "FONDATION CARTIER",
+        "address": "164-168 rue de Rivoli",
+        "postal_code": "75001",
+        "arrondissement": "01",
+        "date": "05/06/2025",
+        "perimeter": "164-168 rue de Rivoli | 2 place du Palais Royal | 151-153 bis rue Saint-Honoré | 1 rue Marengo",
+        "source_file": "arrete_cadre_publication_cdvp_26_mai_2025_2_ocr.txt",
+        "page": 5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.3301901,
+          48.86789
+        ]
+      },
+      "properties": {
+        "id": "20250761 VS 75",
+        "type": "VS",
+        "name": "Vincent BADIE",
+        "role": "directeur sécurité sûreté",
+        "company": "BOUCHERON",
+        "address": "26 place Vendôme",
+        "postal_code": "75001",
+        "arrondissement": "01",
+        "date": "05/06/2025",
+        "perimeter": "26 place Vendôme | 26 bis place Vendôme | 24 place Vendôme",
+        "source_file": "arrete_cadre_publication_cdvp_26_mai_2025_2_ocr.txt",
+        "page": 6
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.3335471,
+          48.8633736
+        ]
+      },
+      "properties": {
+        "id": "20220164 BVS 75",
+        "type": "BVS",
+        "name": "Yamna DKHISSI",
+        "role": "directrice du restaurant",
+        "company": "McDONALD'S PARIS NORD RESTAURANT PARIS LOUVRE",
+        "address": "184 rue de Rivoli",
+        "postal_code": "75001",
+        "arrondissement": "01",
+        "date": "05/06/2025",
+        "perimeter": "",
+        "source_file": "arrete_cadre_publication_cdvp_26_mai_2025_2_ocr.txt",
+        "page": 6
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.3276536,
+          48.8652827
+        ]
+      },
+      "properties": {
+        "id": "20251022 VS 75",
+        "type": "VS",
+        "name": "Pierre DUCASSE",
+        "role": "directeur technique",
+        "company": "SAS PATISSERIE E. LADUREE à l'enseigne LADUREE",
+        "address": "232 rue de Rivoli",
+        "postal_code": "75001",
+        "arrondissement": "01",
+        "date": "05/06/2025",
+        "perimeter": "",
+        "source_file": "arrete_cadre_publication_cdvp_26_mai_2025_2_ocr.txt",
+        "page": 6
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.3306142,
+          48.8652882
+        ]
+      },
+      "properties": {
+        "id": "20242850 VS 75",
+        "type": "VS",
+        "name": "Monika BRZOZOWSKA",
+        "role": "store manager",
+        "company": "GOLDEN GOOSE FRANCE SAS",
+        "address": "9 rue du 29 juillet",
+        "postal_code": "75001",
+        "arrondissement": "01",
+        "date": "05/06/2025",
+        "perimeter": "",
+        "source_file": "arrete_cadre_publication_cdvp_26_mai_2025_2_ocr.txt",
+        "page": 6
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.3419787,
+          48.8606735
+        ]
+      },
+      "properties": {
+        "id": "20250650 VS 75",
+        "type": "VS",
+        "name": "Soufiane CHEMMAL",
+        "role": "responsable de la prévention des pertes",
+        "company": "URBAN FRANCE RETAIL",
+        "address": "146 rue de Rivoli",
+        "postal_code": "75001",
+        "arrondissement": "01",
+        "date": "05/06/2025",
+        "perimeter": "",
+        "source_file": "arrete_cadre_publication_cdvp_26_mai_2025_2_ocr.txt",
+        "page": 7
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.3298418,
+          48.865906
+        ]
+      },
+      "properties": {
+        "id": "20250898 VS 75",
+        "type": "VS",
+        "name": "George DAVID",
+        "role": "responsable sécurité",
+        "company": "SUNGLASS HUT FRANCE à l'enseigne OLIVER PEOPLES",
+        "address": "223 rue Saint-Honoré",
+        "postal_code": "75001",
+        "arrondissement": "01",
+        "date": "05/06/2025",
+        "perimeter": "",
+        "source_file": "arrete_cadre_publication_cdvp_26_mai_2025_2_ocr.txt",
+        "page": 7
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.3334985,
+          48.8654362
+        ]
+      },
+      "properties": {
+        "id": "20250662 VS 75",
+        "type": "VS",
+        "name": "Samuel RICHARDOT",
+        "role": "gérant",
+        "company": "SARL BOOKLOAN à l'enseigne LIBRAIRIE JUNKU",
+        "address": "18 rue des Pyramides",
+        "postal_code": "75001",
+        "arrondissement": "01",
+        "date": "05/06/2025",
+        "perimeter": "",
+        "source_file": "arrete_cadre_publication_cdvp_26_mai_2025_2_ocr.txt",
+        "page": 7
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.3442338,
+          48.8666129
+        ]
+      },
+      "properties": {
+        "id": "20250590 VS 75",
+        "type": "VS",
+        "name": "Antoine MOTHAY",
+        "role": "fondateur",
+        "company": "SAS LA CADETTE",
+        "address": "67 rue Montmartre",
+        "postal_code": "75002",
+        "arrondissement": "02",
+        "date": "05/06/2025",
+        "perimeter": "",
+        "source_file": "arrete_cadre_publication_cdvp_26_mai_2025_2_ocr.txt",
+        "page": 9
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.3508307,
+          48.8659234
+        ]
+      },
+      "properties": {
+        "id": "20201019 VSR 75",
+        "type": "VSR",
+        "name": "Thierry LEVY",
+        "role": "président",
+        "company": "LES ZINCS",
+        "address": "164 rue Saint-Denis",
+        "postal_code": "75002",
+        "arrondissement": "02",
+        "date": "05/06/2025",
+        "perimeter": "",
+        "source_file": "arrete_cadre_publication_cdvp_26_mai_2025_2_ocr.txt",
+        "page": 9
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.3412869,
+          48.8716197
+        ]
+      },
+      "properties": {
+        "id": "20250800 VS 75",
+        "type": "VS",
+        "name": "Kiruththiga CHANDREAKUMARAN",
+        "role": "gérante",
+        "company": "SUB-MONTMARTRE à l'enseigne SUBWAY GRANDS BOULEVARDS",
+        "address": "15 boulevard Montmartre",
+        "postal_code": "75002",
+        "arrondissement": "02",
+        "date": "05/06/2025",
+        "perimeter": "",
+        "source_file": "arrete_cadre_publication_cdvp_26_mai_2025_2_ocr.txt",
+        "page": 10
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.3472394,
+          48.8662809
+        ]
+      },
+      "properties": {
+        "id": "20242784 VS 75",
+        "type": "VS",
+        "name": "Kevin XU",
+        "role": "gérant",
+        "company": "BAR TABAC LA HAVANE",
+        "address": "102 rue Montorgueil",
+        "postal_code": "75002",
+        "arrondissement": "02",
+        "date": "05/06/2025",
+        "perimeter": "",
+        "source_file": "arrete_cadre_publication_cdvp_26_mai_2025_2_ocr.txt",
+        "page": 10
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.338323,
+          48.870837
+        ]
+      },
+      "properties": {
+        "id": "20250575 VS 75",
+        "type": "VS",
+        "name": "Thierry GUEZ",
+        "role": "gérant",
+        "company": "PANORAMA VIVIENNE",
+        "address": "36 rue de Vivienne",
+        "postal_code": "75002",
+        "arrondissement": "02",
+        "date": "05/06/2025",
+        "perimeter": "",
+        "source_file": "arrete_cadre_publication_cdvp_26_mai_2025_2_ocr.txt",
+        "page": 10
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.3554167,
+          48.866783
+        ]
+      },
+      "properties": {
+        "id": "20250588 VS 75",
+        "type": "VS",
+        "name": "",
+        "role": "responsable télécom",
+        "company": "CONSERVATOIRE NATIONAL DES ARTS ET METIERS",
+        "address": "292 rue Saint-Martin",
+        "postal_code": "75003",
+        "arrondissement": "03",
+        "date": "05/06/2025",
+        "perimeter": "2 rue Conté | 4 rue Vaucanson | 1 rue Montgolfier",
+        "source_file": "arrete_cadre_publication_cdvp_26_mai_2025_2_ocr.txt",
+        "page": 11
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.3565899,
+          48.8653465
+        ]
+      },
+      "properties": {
+        "id": "20090577 VSR 75",
+        "type": "VSR",
+        "name": "Philippe MAITRE",
+        "role": "directeur commercial Sûreté",
+        "company": "PICARD",
+        "address": "35/37 rue Réaumur",
+        "postal_code": "75003",
+        "arrondissement": "03",
+        "date": "05/06/2025",
+        "perimeter": "",
+        "source_file": "arrete_cadre_publication_cdvp_26_mai_2025_2_ocr.txt",
+        "page": 11
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.3319023,
+          48.8565074
+        ]
+      },
+      "properties": {
+        "id": "20250639 VS 75",
+        "type": "VS",
+        "name": "Veselin PERKOVIC",
+        "role": "président",
+        "company": "MONTE FOOD",
+        "address": "27 rue des Saints-Pères",
+        "postal_code": "75006",
+        "arrondissement": "06",
+        "date": "05/06/2025",
+        "perimeter": "",
+        "source_file": "arrete_cadre_publication_cdvp_26_mai_2025_2_ocr.txt",
+        "page": 18
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.3379094,
+          48.8514857
+        ]
+      },
+      "properties": {
+        "id": "20250755 VS 75",
+        "type": "VS",
+        "name": "Céline REN",
+        "role": "gérante",
+        "company": "SARL FIVE BAR",
+        "address": "5 rue Saint Sulpice",
+        "postal_code": "75006",
+        "arrondissement": "06",
+        "date": "05/06/2025",
+        "perimeter": "",
+        "source_file": "arrete_cadre_publication_cdvp_26_mai_2025_2_ocr.txt",
+        "page": 18
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.3370222,
+          48.8539784
+        ]
+      },
+      "properties": {
+        "id": "20250874 VS 75",
+        "type": "VS",
+        "name": "Pierre LONG",
+        "role": "gérant",
+        "company": "SAS BAR DU MARCHE à l'enseigne BAR DU MARCHE",
+        "address": "75 rue de Seine",
+        "postal_code": "75006",
+        "arrondissement": "06",
+        "date": "05/06/2025",
+        "perimeter": "",
+        "source_file": "arrete_cadre_publication_cdvp_26_mai_2025_2_ocr.txt",
+        "page": 18
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.3379457,
+          48.8538002
+        ]
+      },
+      "properties": {
+        "id": "20250863 VS 75",
+        "type": "VS",
+        "name": "Stefano SERENI",
+        "role": "président",
+        "company": "B2S à l'enseigne AMORINO",
+        "address": "4 rue de Buci",
+        "postal_code": "75006",
+        "arrondissement": "06",
+        "date": "05/06/2025",
+        "perimeter": "",
+        "source_file": "arrete_cadre_publication_cdvp_26_mai_2025_2_ocr.txt",
+        "page": 19
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.3090709,
+          48.8521345
+        ]
+      },
+      "properties": {
+        "id": "20250954 VS 75",
+        "type": "VS",
+        "name": "Arnaud BEUCHER",
+        "role": "chef du bureau de la sécurité",
+        "company": "MINISTERES SOCIAUX",
+        "address": "14 avenue Duquesne",
+        "postal_code": "75007",
+        "arrondissement": "07",
+        "date": "05/06/2025",
+        "perimeter": "14 avenue Duquesne | 9 avenue de Lowendal | 1 place de Fontenoy | 22 rue D'estrées | 8 avenue de Ségur",
+        "source_file": "arrete_cadre_publication_cdvp_26_mai_2025_2_ocr.txt",
+        "page": 21
+      }
+    }
+  ]
+}

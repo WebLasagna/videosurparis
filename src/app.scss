@@ -1,0 +1,151 @@
+@import url('https://api.mapbox.com/mapbox-gl-js/v3.0.1/mapbox-gl.css');
+@import url('https://api.fontshare.com/v2/css?f[]=beVietnam-pro@400,500,600,700,800,900&display=swap');
+@import url('https://fonts.googleapis.com/icon?family=Material+Icons');
+
+body {
+  margin: 0;
+  font-family: 'Be Vietnam Pro', Arial, Helvetica, sans-serif;
+}
+
+a {
+  color: #757575;
+  font-weight: 600;
+  text-decoration: none;
+  border-bottom: 0.5px solid #757575;
+  cursor: pointer;
+  transition: all .3s;
+
+  &:hover {
+    color: #a5a5a5;
+    border-bottom: 0.5px solid #a5a5a5;
+  }
+  
+  &:active {
+    color: #757575;
+    border-bottom: 0.5px solid #757575;
+  }
+}
+
+input {
+  border: 0.5px solid #757575;
+  font-family: 'Be Vietnam Pro', Arial, Helvetica, sans-serif;
+  font-size: 1.1rem;
+  font-weight: 500;
+  outline: none;
+  border-radius: 15px;
+  padding: 8px 10px;
+}
+
+button {
+  display: inline-block;
+  margin-left: 0;
+  background-color: #fff;
+  font-family: 'Be Vietnam Pro', Arial, Helvetica, sans-serif;
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #000;
+  border: 0.5px solid #757575;
+  border-radius: 8px;
+  outline: none;
+  padding: 6px 8px;
+  cursor: pointer;
+  transition: all .3s;
+
+  &:hover {
+    background-color: #f0f0f0;
+    border: 0.5px solid #a5a5a5;
+  }
+
+  &:active {
+    background-color: #e0e0e0;
+    border: 0.5px solid #757575;
+  }
+
+  &:disabled {
+    background-color: #fafafa;
+    color: #c0c0c0;
+    border: 0.5px solid #e0e0e0;
+  }
+}
+
+select {
+  font-family: 'Be Vietnam Pro', Arial, Helvetica, sans-serif;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #000;
+  border: 0.5px solid #757575;
+  border-radius: 8px;
+  outline: none;
+  padding: 6px 8px;
+  cursor: pointer;
+  transition: all .3s;
+
+  &:hover {
+    border: 0.5px solid #a5a5a5;
+  }
+
+  &:active {
+    border: 0.5px solid #757575;
+  }
+}
+
+a.mapboxgl-ctrl-logo, .mapbox-improve-map {
+  display: none;
+}
+
+.mapboxgl-ctrl button i {
+  margin: 2px;
+  font-size: 1.2rem;
+}
+
+.modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background-color: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 2;
+
+  .content {
+    position: relative;
+    display: flex;
+    flex-flow: column nowrap;
+    align-items: flex-start;
+    width: 700px;
+    max-height: 90%;
+    overflow-y: auto;
+    padding: 20px;
+    border-radius: 8px;
+    background-color: white;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+
+    .close {
+      position: absolute;
+      top: 10px;
+      right: 10px;
+      font-size: 1.5rem;
+      cursor: pointer;
+    }
+
+    .title {
+      margin-bottom: 8px;
+      font-size: 1.6rem;
+      font-weight: 600;
+    }
+
+    p {
+      line-height: 1.5;
+      margin: 6px 0;
+    }
+  }
+}
+
+@media screen and (max-width: 600px) {
+  .modal .content {
+    width: 90%;
+  }
+}
